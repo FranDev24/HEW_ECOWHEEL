@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Preguntas y dudas generales
+    url: https://github.com/FranDev24/HEW_ECOWHEEL/discussions
+    about: Usa Discussions para preguntas y conversación de la comunidad.
+  - name: Normas para contribuir
+    url: https://github.com/FranDev24/HEW_ECOWHEEL/blob/main/CONTRIBUTING.md
+    about: Lee cómo proponer cambios antes de abrir un pull request.
